@@ -4,7 +4,7 @@ You are in the lobby of a library.  There are several doorway's leading elsewher
 
 Lobby - Exits to other sites - Reference Room - Mr Jefferson's Library - Homeschooling curricula - Gameroom - Prepper's Foxhole - Before Times Museum - The Wiki Deck - CIC
 
-RedTeam Breakout Room - Downloads - About - Contact
+[RedTeam Breakout Room](https://github.com/macrobius/Encyclopedia/wiki/RedTeam-Breakout-Room) - Downloads - About - Contact
 
 -----
 
