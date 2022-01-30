@@ -4,14 +4,14 @@ Lobby [here] - Exits to other sites - Reference Room - Mr Jefferson's Library - 
 
 -----
 
-Intelligence Analysis Resources:
+Intelligence Analysis and Critical Thinking Resources:
 
 -----
 
 Emergency home for two sets of resources while Claroline software is down:
 
-CIC (Confederate Intelligence Community)
+CIC (Confederate Intelligence Community) - TBD
 
-STI (St Theodore's Insitute)
+STI (St Theodore's Insitute) - TBD
 
 
