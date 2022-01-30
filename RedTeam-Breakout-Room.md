@@ -1,6 +1,6 @@
-Lobby [here] - Exits to other sites - Reference Room - Mr Jefferson's Library - Homeschooling curricula - Game Room - Prepper's Foxhole - Before Times Museum - Periodical Reading Room - The Wiki Holodeck - [CIC](https://github.com/macrobius/Encyclopedia/wiki/RedTeam-Breakout-Room) - [STI](https://github.com/macrobius/Encyclopedia/wiki/RedTeam-Breakout-Room)
+[Lobby](https://github.com/macrobius/Encyclopedia/wiki) - Exits to other sites - Reference Room - Mr Jefferson's Library - Homeschooling curricula - Game Room - Prepper's Foxhole - Before Times Museum - Periodical Reading Room - The Wiki Holodeck - [CIC](https://github.com/macrobius/Encyclopedia/wiki/RedTeam-Breakout-Room) - [STI](https://github.com/macrobius/Encyclopedia/wiki/RedTeam-Breakout-Room)
 
-[RedTeam Breakout Room](https://github.com/macrobius/Encyclopedia/wiki/RedTeam-Breakout-Room) - Downloads - About - [Contact](https://linktr.ee/macrobius)
+[RedTeam Breakout Room](https://github.com/macrobius/Encyclopedia/wiki/RedTeam-Breakout-Room) [here] - Downloads - About - [Contact](https://linktr.ee/macrobius)
 
 -----
 
