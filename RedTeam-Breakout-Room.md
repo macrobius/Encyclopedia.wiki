@@ -6,4 +6,12 @@ Lobby [here] - Exits to other sites - Reference Room - Mr Jefferson's Library - 
 
 Intelligence Analysis Resources:
 
+-----
+
+Emergency home for two sets of resources while Claroline software is down:
+
+CIC (Confederate Intelligence Community)
+
+STI (St Theodore's Insitute)
+
 
